@@ -1,0 +1,6 @@
+{
+  "name": "NOVA Payment Announcer",
+  "description": "Complete native Android Kotlin & Jetpack Compose UPI payment notification announcer with Hindi Text-to-Speech, safe incoming-only detection, foreground service, and downloadable Gradle project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

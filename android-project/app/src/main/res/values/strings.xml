@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA Payment Announcer</string>
+    <string name="notification_listener_label">NOVA Payment Announcer</string>
+
+    <string name="channel_service_name">Background Announcer</string>
+    <string name="channel_service_description">Keeps Hindi Text-to-Speech ready for incoming UPI payment alerts.</string>
+
+    <string name="channel_alerts_name">Payment Alert Logs</string>
+    <string name="channel_alerts_description">Local notification alert summaries. Not bank verification.</string>
+
+    <string name="fg_service_title">NOVA Payment Announcer is active</string>
+    <string name="fg_service_text">Listening for authorized incoming UPI payment alerts in Hindi.</string>
+    <string name="fg_service_pause">Pause</string>
+</resources>
