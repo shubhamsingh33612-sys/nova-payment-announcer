@@ -93,7 +93,7 @@ class NovaTtsEngine(
             return
         }
 
-        val runner = {
+        val runner: () -> Unit = {
             mainHandler.post {
                 val engine = tts
                 if (engine == null || !isReady) {
